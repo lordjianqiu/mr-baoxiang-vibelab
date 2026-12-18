@@ -1,0 +1,12 @@
+/.gradle/
+/build/
+/launcher/build/
+/launcher/.cxx/
+/unityLibrary/build/
+/unityLibrary/.cxx/
+/unityLibrary/xrmanifest.androidlib/build/
+/unityLibrary/symbols/
+/unityLibrary/src/main/Il2CppOutputProject/
+/local.properties
+*.apk
+*.aab
